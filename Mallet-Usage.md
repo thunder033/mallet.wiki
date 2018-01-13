@@ -1,6 +1,6 @@
 To use **Mallet**, you simply need to import classes and start building, the first step is to create you application class by extending the class of the desired framework:
 
-    import { WebGLApp } from 'mallet';
+    import { IWebGLResourceContext, WebGLApp } from 'mallet';
     
     class MyApp extends WebGLApp {
         
